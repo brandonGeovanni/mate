@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecuaciones cuadráticas | MateLab</title>
+    <link rel="stylesheet" href="mate.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">M</span> MateLab
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a class="active" href="ecuaciones.html">Ecuaciones</a>
+        <a href="figuras.html">Áreas y perímetros</a>
+        <a href="calificaciones.html">Calificaciones</a>
+    </nav>
+</header>
+
+<main class="page-wrap">
+
+    <div class="page-intro">
+        <span class="eyebrow">01 · ÁLGEBRA</span>
+        <h1>Solución de <span>ecuaciones cuadráticas</span></h1>
+        <p>Escribe los valores de a, b y c para resolver la ecuación.</p>
+    </div>
+
+    <section class="workspace">
+
+        <div class="panel calculator-panel">
+
+            <div class="panel-title">
+                <div>
+                    <span class="eyebrow">CALCULADORA</span>
+                    <h2>Ingresa los coeficientes</h2>
+                </div>
+                <span class="status-dot">En línea</span>
+            </div>
+
+            <div class="equation-display">
+                <span id="eqA">a</span>x² +
+                <span id="eqB">b</span>x +
+                <span id="eqC">c</span> = 0
+            </div>
+
+            <form id="quadraticForm">
+
+                <div class="field-grid three">
+
+                    <label>
+                        Coeficiente a
+                        <input id="coefA" type="number" step="any" value="1" required>
+                    </label>
+
+                    <label>
+                        Coeficiente b
+                        <input id="coefB" type="number" step="any" value="-5" required>
+                    </label>
+
+                    <label>
+                        Coeficiente c
+                        <input id="coefC" type="number" step="any" value="6" required>
+                    </label>
+
+                </div>
+
+                <button class="btn btn-primary" type="submit">
+                    Resolver ecuación →
+                </button>
+
+            </form>
+
+            <div class="result-box" id="quadraticResult">
+                <div class="result-placeholder">
+                    Los resultados aparecerán aquí.
+                </div>
+            </div>
+
+        </div>
+
+        <aside class="panel info-panel">
+
+            <div class="formula-icon">x²</div>
+
+            <span class="eyebrow">FÓRMULA GENERAL</span>
+
+            <h2>Una fórmula, distintas soluciones.</h2>
+
+            <div class="formula">
+                x = −b ± √(b² − 4ac) / 2a
+            </div>
+
+            <p>
+                El discriminante indica cuántas soluciones reales tiene
+                la ecuación.
+            </p>
+
+            <ul class="legend">
+                <li>Positivo: dos soluciones reales.</li>
+                <li>Cero: una solución real doble.</li>
+                <li>Negativo: dos soluciones complejas.</li>
+            </ul>
+
+        </aside>
+
+    </section>
+</main>
+
+<footer>
+    <span>MateLab</span>
+    <a href="index.html">Volver al inicio ↑</a>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/ecuaciones.js"></script>
+
+</body>
+</html>

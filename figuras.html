@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Áreas y perímetros | MateLab</title>
+    <link rel="stylesheet" href="mate.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">M</span> MateLab
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="ecuaciones.html">Ecuaciones</a>
+        <a class="active" href="figuras.html">Áreas y perímetros</a>
+        <a href="calificaciones.html">Calificaciones</a>
+    </nav>
+</header>
+
+<main class="page-wrap">
+
+    <div class="page-intro">
+        <span class="eyebrow">02 · GEOMETRÍA</span>
+        <h1>Áreas y <span>perímetros</span></h1>
+        <p>Selecciona una figura, captura sus medidas y obtén el resultado.</p>
+    </div>
+
+    <div class="shape-grid">
+
+        <!-- CUADRADO -->
+        <section class="panel shape-card">
+
+            <div class="shape-visual">
+                <svg viewBox="0 0 160 110">
+                    <rect x="43" y="12" width="74" height="74"
+                    fill="#a78bfa" fill-opacity=".2"
+                    stroke="#8b5cf6" stroke-width="3"/>
+                </svg>
+            </div>
+
+            <span class="eyebrow">FIGURA 01</span>
+            <h2>Cuadrado</h2>
+            <p>Todos sus lados tienen la misma medida.</p>
+
+            <form class="shape-form" data-shape="square">
+                <label>
+                    Medida del lado
+                    <input name="side" type="number" min="0"
+                    step="any" placeholder="Ej. 5" required>
+                </label>
+
+                <button class="btn btn-secondary" type="submit">
+                    Calcular
+                </button>
+            </form>
+
+            <div class="shape-result">
+                Área: —
+                <span>Perímetro: —</span>
+            </div>
+
+        </section>
+
+        <!-- RECTÁNGULO -->
+        <section class="panel shape-card">
+
+            <div class="shape-visual">
+                <svg viewBox="0 0 160 110">
+                    <rect x="25" y="24" width="110" height="58"
+                    fill="#60a5fa" fill-opacity=".2"
+                    stroke="#3b82f6" stroke-width="3"/>
+                </svg>
+            </div>
+
+            <span class="eyebrow">FIGURA 02</span>
+            <h2>Rectángulo</h2>
+            <p>Tiene dos lados largos y dos lados cortos.</p>
+
+            <form class="shape-form" data-shape="rectangle">
+
+                <div class="field-grid">
+                    <label>
+                        Base
+                        <input name="base" type="number" min="0"
+                        step="any" required>
+                    </label>
+
+                    <label>
+                        Altura
+                        <input name="height" type="number" min="0"
+                        step="any" required>
+                    </label>
+                </div>
+
+                <button class="btn btn-secondary" type="submit">
+                    Calcular
+                </button>
+            </form>
+
+            <div class="shape-result">
+                Área: —
+                <span>Perímetro: —</span>
+            </div>
+
+        </section>
+
+        <!-- TRIÁNGULO -->
+        <section class="panel shape-card">
+
+            <div class="shape-visual">
+                <svg viewBox="0 0 160 110">
+                    <path d="M80 12 L137 88 L23 88 Z"
+                    fill="#34d399" fill-opacity=".2"
+                    stroke="#10b981" stroke-width="3"/>
+                </svg>
+            </div>
+
+            <span class="eyebrow">FIGURA 03</span>
+            <h2>Triángulo</h2>
+            <p>Usa la base, altura y los tres lados.</p>
+
+            <form class="shape-form" data-shape="triangle">
+
+                <div class="field-grid">
+
+                    <label>Base
+                        <input name="base" type="number" min="0"
+                        step="any" required>
+                    </label>
+
+                    <label>Altura
+                        <input name="height" type="number" min="0"
+                        step="any" required>
+                    </label>
+
+                    <label>Lado 1
+                        <input name="side1" type="number" min="0"
+                        step="any" required>
+                    </label>
+
+                    <label>Lado 2
+                        <input name="side2" type="number" min="0"
+                        step="any" required>
+                    </label>
+
+                </div>
+
+                <button class="btn btn-secondary" type="submit">
+                    Calcular
+                </button>
+
+            </form>
+
+            <div class="shape-result">
+                Área: —
+                <span>Perímetro: —</span>
+            </div>
+
+        </section>
+
+        <!-- CÍRCULO -->
+        <section class="panel shape-card">
+
+            <div class="shape-visual">
+                <svg viewBox="0 0 160 110">
+                    <circle cx="80" cy="52" r="39"
+                    fill="#fb923c" fill-opacity=".2"
+                    stroke="#f97316" stroke-width="3"/>
+                </svg>
+            </div>
+
+            <span class="eyebrow">FIGURA 04</span>
+            <h2>Círculo</h2>
+            <p>El radio va del centro hasta el borde.</p>
+
+            <form class="shape-form" data-shape="circle">
+
+                <label>
+                    Radio
+                    <input name="radius" type="number" min="0"
+                    step="any" placeholder="Ej. 3" required>
+                </label>
+
+                <button class="btn btn-secondary" type="submit">
+                    Calcular
+                </button>
+
+            </form>
+
+            <div class="shape-result">
+                Área: —
+                <span>Perímetro: —</span>
+            </div>
+
+        </section>
+
+    </div>
+</main>
+
+<footer>
+    <span>MateLab</span>
+    <a href="index.html">Volver al inicio ↑</a>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/figuras.js"></script>
+
+</body>
+</html>
